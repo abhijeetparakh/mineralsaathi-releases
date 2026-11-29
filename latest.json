@@ -1,5 +1,5 @@
 {
-  "version": "1.98.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.98.1.zip",
-  "notes": "WhatsApp ticks: 🔌 Test connection now shows why messages stay at one tick — the WhatsApp account not subscribed to the Meta app (new 🔧 Subscribe now button), WMessage Saathi fetch not set or failing — and when the last tick came in. The WhatsApp log shows ✓ SENT / ✓✓ DELIVERED / ✓✓ READ / FAILED as Meta reports them, with a warning at the top when no ticks are coming in."
+  "version": "1.98.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.98.2.zip",
+  "notes": "Dashboard: a “⚠ Bags running low” box when any bag type has fewer than 500 bags in hand (or fewer than its own minimum stock, when that is set higher) — lowest first, with links to Bag entry and Bag stock."
 }
