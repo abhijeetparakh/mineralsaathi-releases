@@ -1,5 +1,5 @@
 {
-  "version": "1.98.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.98.2.zip",
-  "notes": "Dashboard: a “⚠ Bags running low” box when any bag type has fewer than 500 bags in hand (or fewer than its own minimum stock, when that is set higher) — lowest first, with links to Bag entry and Bag stock."
+  "version": "1.99.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.99.0.zip",
+  "notes": "Old invoices: when the packing of a buyer's item was changed in Buyers (bag type, packing type, our / buyer's bags, liner), the saved invoice shows what changed and a “↻ Update packing & save invoice” button (edit password). Only the packing of those lines changes — quantity, bags, rates and the rest stay locked; the invoice PDF is made again."
 }
