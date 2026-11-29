@@ -1,5 +1,5 @@
 {
-  "version": "1.99.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.99.0.zip",
-  "notes": "Old invoices: when the packing of a buyer's item was changed in Buyers (bag type, packing type, our / buyer's bags, liner), the saved invoice shows what changed and a “↻ Update packing & save invoice” button (edit password). Only the packing of those lines changes — quantity, bags, rates and the rest stay locked; the invoice PDF is made again."
+  "version": "1.99.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.99.1.zip",
+  "notes": "E-way bill: drop the e-way bill PDF straight onto the invoice — a “📄 Drop the e-way bill PDF here” box on every saved invoice that has none, and the same drop box in the e-way bill window of Save & print. The PDF is checked against the invoice and kept with it (prints on the back)."
 }
