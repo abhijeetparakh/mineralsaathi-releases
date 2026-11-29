@@ -1,5 +1,5 @@
 {
-  "version": "1.99.3",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.99.3.zip",
-  "notes": "Settings → This Computer → Backup & Files → E-way bill folder: new “Where the browser downloads the e-way bill PDF” (starts as the Downloads folder). Save & print, Attach e-way bill and Save now look there too (PDFs of the last 60 days), so a downloaded e-way bill is found and attached by itself."
+  "version": "1.99.4",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.99.4.zip",
+  "notes": "E-way bill: when a PDF is in the folder but does not belong to the invoice, the e-way bill window now says which PDF and why (GSTIN / invoice no. / no e-way bill no. on it, or not a text PDF). A new invoice saved with plain Save also picks up its e-way bill PDF from the folders."
 }
