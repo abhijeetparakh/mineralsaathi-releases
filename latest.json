@@ -1,5 +1,5 @@
 {
-  "version": "1.99.5",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.99.5.zip",
-  "notes": "WhatsApp: an invoice already sent on WhatsApp (by hand or automatically) is no longer planned for automatic sending when its L.R. copy is attached; sending by hand cancels a planned automatic send of the same invoice / sample dispatch at once (shown as SKIPPED — Already sent by hand). Old waiting entries of already-sent invoices are cleared."
+  "version": "1.99.6",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.99.6.zip",
+  "notes": "WhatsApp → Test connection: when fetching works but no tick has ever come from Meta, it now says so and names the Meta app this WhatsApp account sends its ticks and replies to, with what to check there."
 }
