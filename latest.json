@@ -1,5 +1,5 @@
 {
-  "version": "1.99.4",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.99.4.zip",
-  "notes": "E-way bill: when a PDF is in the folder but does not belong to the invoice, the e-way bill window now says which PDF and why (GSTIN / invoice no. / no e-way bill no. on it, or not a text PDF). A new invoice saved with plain Save also picks up its e-way bill PDF from the folders."
+  "version": "1.99.5",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.99.5.zip",
+  "notes": "WhatsApp: an invoice already sent on WhatsApp (by hand or automatically) is no longer planned for automatic sending when its L.R. copy is attached; sending by hand cancels a planned automatic send of the same invoice / sample dispatch at once (shown as SKIPPED — Already sent by hand). Old waiting entries of already-sent invoices are cleared."
 }
