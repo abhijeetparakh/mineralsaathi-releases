@@ -1,5 +1,5 @@
 {
-  "version": "1.98.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.98.0.zip",
-  "notes": "Invoice → 📎 L.R. copy: the net L.R. amount (Total / Grand total, else Freight) is read too, shown as freight per MT and per kg, and filled in as the invoice's freight rate when that is empty (a different freight is pointed out). A photo of the L.R. is cut to the paper — the table or floor around it is removed."
+  "version": "1.98.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.98.1.zip",
+  "notes": "WhatsApp ticks: 🔌 Test connection now shows why messages stay at one tick — the WhatsApp account not subscribed to the Meta app (new 🔧 Subscribe now button), WMessage Saathi fetch not set or failing — and when the last tick came in. The WhatsApp log shows ✓ SENT / ✓✓ DELIVERED / ✓✓ READ / FAILED as Meta reports them, with a warning at the top when no ticks are coming in."
 }
