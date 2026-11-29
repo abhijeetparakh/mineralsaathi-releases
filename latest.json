@@ -1,5 +1,5 @@
 {
-  "version": "1.99.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.99.1.zip",
-  "notes": "E-way bill: drop the e-way bill PDF straight onto the invoice — a “📄 Drop the e-way bill PDF here” box on every saved invoice that has none, and the same drop box in the e-way bill window of Save & print. The PDF is checked against the invoice and kept with it (prints on the back)."
+  "version": "1.99.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.99.2.zip",
+  "notes": "New invoice / edit: a “📄 Drop the e-way bill PDF here” box under the e-way bill no. — drop the PDF before saving; it is checked against the invoice at once, its number is filled in, and it is kept with the invoice on Save or Save & print (no searching afterwards)."
 }
