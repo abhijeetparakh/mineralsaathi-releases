@@ -1,5 +1,5 @@
 {
-  "version": "1.99.6",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.99.6.zip",
-  "notes": "WhatsApp → Test connection: when fetching works but no tick has ever come from Meta, it now says so and names the Meta app this WhatsApp account sends its ticks and replies to, with what to check there."
+  "version": "1.100.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.100.0.zip",
+  "notes": "Bag reminder email: when a buyer's own bags fall below 500 (or the bag type's minimum), the buyer gets an email listing the bag types needed, and again every 5 days while they stay low. New 'Bag reminder' template in Email templates. Buyers → 'Send bag reminder' YES/NO. Dashboard → Bags running low → new column 'Reminder sent to buyer' with Stop / Start / Send now."
 }
