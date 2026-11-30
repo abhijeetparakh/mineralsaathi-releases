@@ -1,5 +1,5 @@
 {
-  "version": "1.100.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.100.0.zip",
-  "notes": "Bag reminder email: when a buyer's own bags fall below 500 (or the bag type's minimum), the buyer gets an email listing the bag types needed, and again every 5 days while they stay low. New 'Bag reminder' template in Email templates. Buyers → 'Send bag reminder' YES/NO. Dashboard → Bags running low → new column 'Reminder sent to buyer' with Stop / Start / Send now."
+  "version": "1.101.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.101.0.zip",
+  "notes": "Bag reminder for a group of companies: in Bags → Bag types → Stock settings, 'Buyer's own bags' can now be a Group of companies or one Buyer. For a group, one email goes to all the group's buyers (first in To, the rest in CC). Buyers in a group whose items use 'Buyer bags' also get one group email."
 }
