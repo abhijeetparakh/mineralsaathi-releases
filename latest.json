@@ -1,5 +1,5 @@
 {
-  "version": "1.101.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.101.2.zip",
-  "notes": "Reports → IBM Return: new '🔄 Recalculate' button for the selected year — works out every month again from the latest P.P. Enterprise bills, Stock IN and Parakh Marketing invoices, and shows the time it was calculated."
+  "version": "1.101.3",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.101.3.zip",
+  "notes": "IBM Return: input now also counts Parakh Marketing's own inward vouchers (PM- vouchers from other suppliers, not billed by P.P. Enterprise) of diatomaceous earth — amount = the supplier's rate per MT (Master → Suppliers) × rawana qty. Stock IN purchases are matched on the supplier's item of that name (a supplier with several items is no longer left out). The Input table now scrolls sideways and down, with the month column and headings kept in view."
 }
