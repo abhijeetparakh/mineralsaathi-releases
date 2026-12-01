@@ -1,5 +1,5 @@
 {
-  "version": "1.101.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.101.1.zip",
-  "notes": "Fixed: B2C invoice (Online Sale) for a customer's own item gave 'is not in ONLINE SALE's items' when saving — the e-way bill look-up before saving (and the e-way bill JSON) did not look at the B2C customer's items."
+  "version": "1.101.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.101.2.zip",
+  "notes": "Reports → IBM Return: new '🔄 Recalculate' button for the selected year — works out every month again from the latest P.P. Enterprise bills, Stock IN and Parakh Marketing invoices, and shows the time it was calculated."
 }
