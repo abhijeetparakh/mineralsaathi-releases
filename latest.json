@@ -1,5 +1,5 @@
 {
-  "version": "1.101.4",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.101.4.zip",
-  "notes": "Marketing → Communication: a QR code to call the first mobile number, just below 'Open enquiry' — scan it with your phone and the call starts."
+  "version": "1.101.5",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.101.5.zip",
+  "notes": "Marketing: new 'Delivery status' column in Sample Dispatch and in Communication → Samples sent — shows the courier, the docket / tracking no. and Delivered or 'On the way — check'. Click the no.: it is copied to the clipboard and the courier's website (Master → Couriers → tracking link) opens, so you just paste it."
 }
