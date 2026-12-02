@@ -1,5 +1,5 @@
 {
-  "version": "1.102.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.102.0.zip",
-  "notes": "New: Factory → Factory Expenses — a rough expense voucher with one half for PPI PLANT and one for KI PLANT (Sl, Details, Qty, Rate, Amount, + Add row, totals). Two types: Monthly expenses (choose the month — every expense head marked Monthly fix comes in both plants by itself; one voucher per month) and General expenses. Expense heads with rate and Monthly fix (yes/no): Master → Item List → Expense heads. Prints on one A4 sheet, landscape, half for each plant (Page setup: Factory expenses voucher)."
+  "version": "1.103.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.103.0.zip",
+  "notes": "New: Reports → Buyer Report. Choose any buyer (or a whole group of companies) and see everything from its first order till today: first and last order, total bought, number of orders, how often it orders, average rate, best year, next order expected; year-by-year chart and a year-wise summary (qty, amount, invoices, rate, change from last year, firm split); month × year grid; items year by year with rate; all invoices with the gap between orders (click to open). Firm and MT / ₹ filters, Export and Print. Also opens from Buyer Chart → a buyer → Full buyer report."
 }
