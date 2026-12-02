@@ -1,5 +1,5 @@
 {
-  "version": "1.103.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.103.1.zip",
-  "notes": "Orders Book: new 'Goods' column on the dashboard (and a badge on each order in the Orders Book) — ⏳ Goods Due or ✅ Ready For Dispatch. Double-click it to change."
+  "version": "1.104.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.104.0.zip",
+  "notes": "Dashboard: 'Latest invoices' removed; new 'Items to manufacture' box next to the big icons — the items of orders with Goods Due, with bags, MT and the first dispatch date. New: Factory → Daily Production — PPI PLANT on top, KI PLANT below; each row: item, colour, mesh, item form, bag type, liner, bag weight, no. of bags (MT worked out), + Add row; month summary day by day, item-wise, and electricity cost per MT from Factory Expenses. Factory Expenses: Details can be chosen or typed new (a new head is added to Expense heads), Narration column (printed only when filled), Preview button, Sl No. for each voucher, a saved voucher changes with the edit password; the print shows only the plant, month and date above each table. Expense heads: choose the plant (or both) — a head of one plant is not offered in the other, and Monthly fix heads come only in their plant."
 }
