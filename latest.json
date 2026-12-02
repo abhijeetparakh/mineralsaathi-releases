@@ -1,5 +1,5 @@
 {
-  "version": "1.101.5",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.101.5.zip",
-  "notes": "Marketing: new 'Delivery status' column in Sample Dispatch and in Communication → Samples sent — shows the courier, the docket / tracking no. and Delivered or 'On the way — check'. Click the no.: it is copied to the clipboard and the courier's website (Master → Couriers → tracking link) opens, so you just paste it."
+  "version": "1.102.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.102.0.zip",
+  "notes": "New: Factory → Factory Expenses — a rough expense voucher with one half for PPI PLANT and one for KI PLANT (Sl, Details, Qty, Rate, Amount, + Add row, totals). Two types: Monthly expenses (choose the month — every expense head marked Monthly fix comes in both plants by itself; one voucher per month) and General expenses. Expense heads with rate and Monthly fix (yes/no): Master → Item List → Expense heads. Prints on one A4 sheet, landscape, half for each plant (Page setup: Factory expenses voucher)."
 }
