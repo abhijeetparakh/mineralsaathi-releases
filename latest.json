@@ -1,5 +1,5 @@
 {
-  "version": "1.106.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.106.0.zip",
-  "notes": "Factory → Reports → Production Cost now shows the whole cost of production, month by month (F.Y. and month to choose; the current F.Y. at first): MT made, Electricity, Factory expenses and Wages each in its own column (₹ and ₹ / MT), and the total cost per MT. Each plant ends with its average cost per MT, and at the very bottom the average cost per MT of all plants together."
+  "version": "1.106.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.106.1.zip",
+  "notes": "Invoice PDF: page 2 is now like the printed back page — the e-way bill made smaller with the delivery location QR box below it on the same page (no separate location page)."
 }
