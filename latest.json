@@ -1,5 +1,5 @@
 {
-  "version": "1.107.11",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.11.zip",
-  "notes": "Electricity bill PDFs open on every PC (office and home): the bill is kept as a path inside the PDF folder and found again where the data folder is on this PC (Google Drive with another drive letter or user folder). Bills saved before are changed over by themselves. The PDF folder chosen on another PC is found the same way."
+  "version": "1.108.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.108.0.zip",
+  "notes": "Payment Reminder: every Due row has ✉ (reminder email) and 💬 (WhatsApp reminder, Meta) buttons. When the buyer has more than one invoice due, a window lists all its due invoices to tick, then Send — the email or WhatsApp uses the Payment reminder template."
 }
