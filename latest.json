@@ -1,5 +1,5 @@
 {
-  "version": "1.107.3",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.3.zip",
-  "notes": "Fixed: electricity bills uploaded before 1.107.1 did not list their earlier months. Their saved PDFs are now read once when Electricity Bills opens, and the months still to upload show as '⏳ Bill not uploaded'. Dropping a bill that is already saved still says 'Bill already present' and also adds the missing months from its 12-month list."
+  "version": "1.107.4",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.4.zip",
+  "notes": "Electricity Bills: the older HT bill layout (without 'Base FPPAS / Regulatory') is read too — units are taken from 'Net KWH Cons. To Bill at LIP rate'."
 }
