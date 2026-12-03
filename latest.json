@@ -1,5 +1,5 @@
 {
-  "version": "1.105.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.105.2.zip",
-  "notes": "Sales invoice: new '📂 Make PDF & open folder' button — makes the invoice PDF again (with the e-way bill on the next page when it is attached) and opens its folder with the file selected. A new invoice (Save or Save & print) also opens its PDF folder by itself."
+  "version": "1.105.3",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.105.3.zip",
+  "notes": "Invoice PDF now also has the delivery location page (QR code for the driver) after the e-way bill — the same box as on the printed back page. Dashboard: the 'Daily production' button on Items to manufacture is removed."
 }
