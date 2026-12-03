@@ -1,5 +1,5 @@
 {
-  "version": "1.107.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.1.zip",
-  "notes": "Electricity Bills: the 12 months' consumption printed at the bottom of a bill is read too — each month not saved yet is listed as '⏳ Bill not uploaded' with its units, so you can see which bills are still to upload; uploading that month's bill completes it. Uploading a bill that is already saved only shows 'Bill already present' (nothing is changed)."
+  "version": "1.107.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.2.zip",
+  "notes": "Electricity Bills: a bill whose K.No. is not of any plant (Item List → Plants), or a bill of another plant dropped on a waiting month, shows 'Wrong bill' and nothing is saved."
 }
