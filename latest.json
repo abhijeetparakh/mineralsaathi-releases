@@ -1,5 +1,5 @@
 {
-  "version": "1.107.7",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.7.zip",
-  "notes": "Parakh Marketing → Parakh Fertilizer invoices are an internal transfer and are no longer counted in bag stock, Factory Wages, Fuel or Production Cost. The PF invoice to the buyer is counted as the dispatch instead. A PM invoice counts as PM → PF when it was made from a PF invoice or when the buyer has Parakh Fertilizer's GSTIN."
+  "version": "1.107.8",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.8.zip",
+  "notes": "Dashboard: a blinking 'PM → PF Invoice' icon shows while a Parakh Fertilizer invoice has no Parakh Marketing → Parakh Fertilizer invoice (click to open it); the P.P. Enterprise icon now shows only while bills are due, and blinks. A new PM → PF invoice prints by itself, 2 copies — after Save of the PF invoice and after 'Make PM → PF invoice'."
 }
