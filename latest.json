@@ -1,5 +1,5 @@
 {
-  "version": "1.106.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.106.2.zip",
-  "notes": "Production Cost report now works on the quantity dispatched each month (the same MT as Factory Wages), so every past month shows its cost per MT. Electricity: the daily meter units × cost per unit; a month without meter readings takes the electricity bills dated in it."
+  "version": "1.106.3",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.106.3.zip",
+  "notes": "Electricity Bills: new Meter reading date — each bill covers the days from the plant's last meter reading date to this one. The list shows the period, days, units a day and units a month, and each plant's average units and ₹ a month. Production Cost: a month without daily meter readings takes its share of the bills by these days."
 }
