@@ -1,5 +1,5 @@
 {
-  "version": "1.106.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.106.1.zip",
-  "notes": "Invoice PDF: page 2 is now like the printed back page — the e-way bill made smaller with the delivery location QR box below it on the same page (no separate location page)."
+  "version": "1.106.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.106.2.zip",
+  "notes": "Production Cost report now works on the quantity dispatched each month (the same MT as Factory Wages), so every past month shows its cost per MT. Electricity: the daily meter units × cost per unit; a month without meter readings takes the electricity bills dated in it."
 }
