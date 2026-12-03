@@ -1,5 +1,5 @@
 {
-  "version": "1.107.5",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.5.zip",
-  "notes": "Electricity Bills: all four JDVVNL bill layouts are read — new and older HT bills, new and older LT (Hindi) bills. LT units now come from 'उपभोग' at the top of the bill (the older LT bill's 'Base / Regular / Special' line holds fuel amounts, not units)."
+  "version": "1.107.6",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.6.zip",
+  "notes": "Production Cost: electricity now shows Units, ₹ / unit and Units / MT for every month, with the average ₹ / unit and units / MT at the bottom of each plant and for all plants. Averages per MT count each cost only over the months that have it. An electricity bill whose earlier bill is not uploaded yet now covers only its own month."
 }
