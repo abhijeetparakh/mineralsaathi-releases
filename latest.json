@@ -1,5 +1,5 @@
 {
-  "version": "1.106.4",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.106.4.zip",
-  "notes": "Sample Dispatch: Sample size can now be typed as well as chosen (e.g. 250 GM). A new size is saved into Marketing → Lists → Sample size by itself; 250gm, 250 g, 2kg are written as 250 GM, 2 KG."
+  "version": "1.107.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.0.zip",
+  "notes": "Item List → Plants: Electricity K.No. for each plant. Electricity Bills: drop the electricity bill PDF (JDVVNL LT or HT bill) — K.No., meter reading date, bill issue date, net payable amount and units (Base FPPAS / Regulatory) are read and filled in, and the plant is found by its K.No. The PDF is saved in the PDF folder → F.Y. → Electricity Bills, named by plant and month of the bill date. The bills list is month by month, with a plant filter; double-click a bill to open its PDF."
 }
