@@ -1,5 +1,5 @@
 {
-  "version": "1.106.3",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.106.3.zip",
-  "notes": "Electricity Bills: new Meter reading date — each bill covers the days from the plant's last meter reading date to this one. The list shows the period, days, units a day and units a month, and each plant's average units and ₹ a month. Production Cost: a month without daily meter readings takes its share of the bills by these days."
+  "version": "1.106.4",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.106.4.zip",
+  "notes": "Sample Dispatch: Sample size can now be typed as well as chosen (e.g. 250 GM). A new size is saved into Marketing → Lists → Sample size by itself; 250gm, 250 g, 2kg are written as 250 GM, 2 KG."
 }
