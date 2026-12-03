@@ -1,5 +1,5 @@
 {
-  "version": "1.105.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.105.0.zip",
-  "notes": "Dashboard: Daily Production icon; the big icons (Orders Expected, P.P. Enterprise, Today's Calls) are smaller. Item List → Plants: opening electric meter reading and date. Daily Production: meter reading of each plant at the end of the day (units used are shown). New Factory → Electricity Bills: plant, bill date, net bill, opening / closing meter, units consumed → cost per unit worked out. New Factory → Reports: Production Cost (meter units × cost per unit ÷ MT made, day by day for each plant, with the average cost per MT of all plants), Fuel Report, Factory Expenses Report (head × month for each plant), Wages Report (month by month for each plant). Factory Expenses: narration is corrected by itself when you leave the box."
+  "version": "1.105.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.105.1.zip",
+  "notes": "Electricity Bills: only Total units consumed — the opening and closing meter boxes are removed. Cost per unit = net bill ÷ units consumed."
 }
