@@ -1,5 +1,5 @@
 {
-  "version": "1.107.9",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.9.zip",
-  "notes": "Dashboard: the Today's Calls icon blinks while there are calls to make (today's or late)."
+  "version": "1.107.10",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.10.zip",
+  "notes": "Dashboard: the Today's Calls icon shows only while calls are due (today's or missed from earlier days), blinking; with no call due there is no icon."
 }
