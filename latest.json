@@ -1,5 +1,5 @@
 {
-  "version": "1.107.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.0.zip",
-  "notes": "Item List → Plants: Electricity K.No. for each plant. Electricity Bills: drop the electricity bill PDF (JDVVNL LT or HT bill) — K.No., meter reading date, bill issue date, net payable amount and units (Base FPPAS / Regulatory) are read and filled in, and the plant is found by its K.No. The PDF is saved in the PDF folder → F.Y. → Electricity Bills, named by plant and month of the bill date. The bills list is month by month, with a plant filter; double-click a bill to open its PDF."
+  "version": "1.107.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.1.zip",
+  "notes": "Electricity Bills: the 12 months' consumption printed at the bottom of a bill is read too — each month not saved yet is listed as '⏳ Bill not uploaded' with its units, so you can see which bills are still to upload; uploading that month's bill completes it. Uploading a bill that is already saved only shows 'Bill already present' (nothing is changed)."
 }
