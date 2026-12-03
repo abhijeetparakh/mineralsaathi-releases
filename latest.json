@@ -1,5 +1,5 @@
 {
-  "version": "1.105.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.105.1.zip",
-  "notes": "Electricity Bills: only Total units consumed — the opening and closing meter boxes are removed. Cost per unit = net bill ÷ units consumed."
+  "version": "1.105.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.105.2.zip",
+  "notes": "Sales invoice: new '📂 Make PDF & open folder' button — makes the invoice PDF again (with the e-way bill on the next page when it is attached) and opens its folder with the file selected. A new invoice (Save or Save & print) also opens its PDF folder by itself."
 }
