@@ -1,5 +1,5 @@
 {
-  "version": "1.107.6",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.6.zip",
-  "notes": "Production Cost: electricity now shows Units, ₹ / unit and Units / MT for every month, with the average ₹ / unit and units / MT at the bottom of each plant and for all plants. Averages per MT count each cost only over the months that have it. An electricity bill whose earlier bill is not uploaded yet now covers only its own month."
+  "version": "1.107.7",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.7.zip",
+  "notes": "Parakh Marketing → Parakh Fertilizer invoices are an internal transfer and are no longer counted in bag stock, Factory Wages, Fuel or Production Cost. The PF invoice to the buyer is counted as the dispatch instead. A PM invoice counts as PM → PF when it was made from a PF invoice or when the buyer has Parakh Fertilizer's GSTIN."
 }
