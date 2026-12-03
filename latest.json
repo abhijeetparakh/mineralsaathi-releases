@@ -1,5 +1,5 @@
 {
-  "version": "1.107.10",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.10.zip",
-  "notes": "Dashboard: the Today's Calls icon shows only while calls are due (today's or missed from earlier days), blinking; with no call due there is no icon."
+  "version": "1.107.11",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.107.11.zip",
+  "notes": "Electricity bill PDFs open on every PC (office and home): the bill is kept as a path inside the PDF folder and found again where the data folder is on this PC (Google Drive with another drive letter or user folder). Bills saved before are changed over by themselves. The PDF folder chosen on another PC is found the same way."
 }
