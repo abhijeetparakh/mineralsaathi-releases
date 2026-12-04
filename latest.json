@@ -1,5 +1,5 @@
 {
-  "version": "1.110.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.110.0.zip",
-  "notes": "New Accounts menu: Receive Payment (payments, TDS, discount, credit / debit notes; ticks the invoices it settles as paid), Payments Received list, Buyer Statement (print / PDF, Excel) and Outstanding report. Buyers master: opening balance (Dr / Cr, as on date). Accounts start date set on the Outstanding page. Dashboard: Receive Payment icon."
+  "version": "1.110.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.110.1.zip",
+  "notes": "Dashboard: the small shortcut icons are smaller and fit in one row."
 }
