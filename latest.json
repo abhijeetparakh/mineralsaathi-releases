@@ -1,5 +1,5 @@
 {
-  "version": "1.109.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.109.1.zip",
-  "notes": "Orders Expected: new 🛒 B2C customers tab next to 🏢 B2B buyers — ONLINE SALE customers (and the older online buyers) with their next expected order, counted from their 2nd order. ✉ Remind sends them the same order reminder email (their email from Buyers B2C); automatic order reminders include them too."
+  "version": "1.109.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.109.2.zip",
+  "notes": "Orders Expected → B2C customers (and B2C Sales): B2C now means every invoice without GSTIN to a buyer without GSTIN — invoices with a Medium of sale (Self, Website, Online …), ONLINE SALE customers, the older 'ONLINE …' buyers, buyers in Buyers without GSTIN, and older unlinked invoices to a person (not a company). Buyers without GSTIN move from the B2B tab to the B2C tab."
 }
