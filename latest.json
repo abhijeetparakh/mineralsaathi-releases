@@ -1,5 +1,5 @@
 {
-  "version": "1.110.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.110.1.zip",
-  "notes": "Dashboard: the small shortcut icons are smaller and fit in one row."
+  "version": "1.110.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.110.2.zip",
+  "notes": "Buyer Report: button 📇 Open in Buyer master opens the chosen buyer's master form."
 }
