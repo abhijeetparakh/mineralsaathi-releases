@@ -1,5 +1,5 @@
 {
-  "version": "1.109.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.109.0.zip",
-  "notes": "Emails now go out in the background: after Send (from any screen) the window closes at once, the email shows in Reports → Email log as ⏳ SENDING and turns SENT or FAILED (with the reason) when it has gone. A failed email is tried 3 times. The test email in Settings still waits for the answer."
+  "version": "1.109.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.109.1.zip",
+  "notes": "Orders Expected: new 🛒 B2C customers tab next to 🏢 B2B buyers — ONLINE SALE customers (and the older online buyers) with their next expected order, counted from their 2nd order. ✉ Remind sends them the same order reminder email (their email from Buyers B2C); automatic order reminders include them too."
 }
