@@ -1,5 +1,5 @@
 {
-  "version": "1.108.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.108.1.zip",
-  "notes": "Orders Expected: a buyer emailed a reminder leaves the list and moves to the new '✉ Reminded' tab. If no order (Orders book) or invoice comes within 30 days of the reminder, the buyer comes back on the list by itself; an order taken keeps it off until invoiced. Buyers who stopped buying always stay on their list."
+  "version": "1.109.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.109.0.zip",
+  "notes": "Emails now go out in the background: after Send (from any screen) the window closes at once, the email shows in Reports → Email log as ⏳ SENDING and turns SENT or FAILED (with the reason) when it has gone. A failed email is tried 3 times. The test email in Settings still waits for the answer."
 }
