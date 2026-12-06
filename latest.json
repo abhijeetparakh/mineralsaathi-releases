@@ -1,5 +1,5 @@
 {
-  "version": "1.111.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.111.0.zip",
-  "notes": "Factory → Reports → Production Report: what each plant made (day by day for a month, or month by month for the F.Y.), meter units used, units per MT, electricity cost at the average ₹ / unit of the last 3 electricity bills, electricity cost per MT, item-wise MT."
+  "version": "1.112.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.112.0.zip",
+  "notes": "Golden rule for PM → PF invoices: whatever Parakh Fertilizer sold, the PM → PF invoice has only PF's own item (Buyers → Parakh Fertilizer under PM), on the total quantity of PF's invoice; bags worked out from that item's bag size (rounded up)."
 }
