@@ -1,5 +1,5 @@
 {
-  "version": "1.112.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.112.0.zip",
-  "notes": "Golden rule for PM → PF invoices: whatever Parakh Fertilizer sold, the PM → PF invoice has only PF's own item (Buyers → Parakh Fertilizer under PM), on the total quantity of PF's invoice; bags worked out from that item's bag size (rounded up)."
+  "version": "1.112.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.112.1.zip",
+  "notes": "WhatsApp Sales invoice B2C template: field 'Courier / lorry / transport' (by courier: the courier; by lorry: lorry no. · transporter). Linking a template shows an example value under each chosen field."
 }
