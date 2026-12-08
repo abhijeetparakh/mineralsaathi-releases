@@ -1,5 +1,5 @@
 {
-  "version": "1.114.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.114.0.zip",
-  "notes": "Payment Reminder: 🌐 button on every due row — opens WhatsApp Web with the reminder message ready (invoice list, total due, bank details) to the buyer's number; check and press Send in WhatsApp. No Meta template needed."
+  "version": "1.114.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.114.1.zip",
+  "notes": "Sales invoice print: the buyer's mobile number in Bill to on every invoice (B2C: the customer's mobile; B2B: Buyers → Mobile / Phone). Old invoices show it too when printed again. Delivery location box of B2C invoices uses the customer's mobile."
 }
