@@ -1,5 +1,5 @@
 {
-  "version": "1.115.6",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.6.zip",
-  "notes": "Electricity Bills: the bills list is shorter (scrolls inside) so the plant averages show without scrolling the page."
+  "version": "1.115.7",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.7.zip",
+  "notes": "Stock IN page: New stock in on the left; on the right Total stock in, then Received from (by supplier), then Stock IN entries."
 }
