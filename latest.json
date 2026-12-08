@@ -1,5 +1,5 @@
 {
-  "version": "1.115.9",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.9.zip",
-  "notes": "Dashboard: the Items to manufacture box removed."
+  "version": "1.116.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.116.0.zip",
+  "notes": "Dashboard: Bags running low box removed; a blinking 🛍️ Bags Running Low icon shows while bags are low. Clicking it opens Bags, where the low bag types blink red (with the buyer bag reminders: Start / Stop / Send now)."
 }
