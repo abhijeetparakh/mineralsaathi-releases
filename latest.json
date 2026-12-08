@@ -1,5 +1,5 @@
 {
-  "version": "1.115.4",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.4.zip",
-  "notes": "Buyer chart window: the buttons (Full buyer report, Order reminder email, Call, WhatsApp, Email) are now the same size and style."
+  "version": "1.115.5",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.5.zip",
+  "notes": "Settings → Data Location → Google Calendar: ON / OFF switch. Off — no follow-up calls or Orders Book dispatch dates go to Google Calendar; the link is kept."
 }
