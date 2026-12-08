@@ -1,5 +1,5 @@
 {
-  "version": "1.117.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.117.1.zip",
-  "notes": "Amazon API settings moved to Settings → Important Settings → Marketplace → Amazon API (opens with the edit password). The Amazon page keeps Sales report, Orders and Returns."
+  "version": "1.117.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.117.2.zip",
+  "notes": "Settings → Marketplace → Amazon API: 'Fetch new orders by itself' ON / OFF switch with your own time — every 1 to 48 hours (default 6)."
 }
