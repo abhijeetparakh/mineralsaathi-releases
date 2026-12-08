@@ -1,5 +1,5 @@
 {
-  "version": "1.114.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.114.2.zip",
-  "notes": "Payment Reminder: B2C invoices now show and remind each customer of Buyers B2C (name and mobile) instead of the ONLINE SALE ledger — WhatsApp Web, WhatsApp (Meta) and email. No more 'Rs.Rs.' when the template already writes Rs. before the amount."
+  "version": "1.115.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.0.zip",
+  "notes": "Factory → Daily Labour: daily entry (date; lines of plant, number of labour, work done, rate, total; + Add line). Factory Wages adds the month's labour under each plant by itself — one row per rate (total labours × rate); a rate with one entry keeps its work done. Payment Reminder 🌐 opens the WhatsApp app of the PC (like Marketing), else WhatsApp Web."
 }
