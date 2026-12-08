@@ -1,5 +1,5 @@
 {
-  "version": "1.115.5",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.5.zip",
-  "notes": "Settings → Data Location → Google Calendar: ON / OFF switch. Off — no follow-up calls or Orders Book dispatch dates go to Google Calendar; the link is kept."
+  "version": "1.115.6",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.6.zip",
+  "notes": "Electricity Bills: the bills list is shorter (scrolls inside) so the plant averages show without scrolling the page."
 }
