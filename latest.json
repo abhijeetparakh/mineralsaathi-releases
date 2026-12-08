@@ -1,5 +1,5 @@
 {
-  "version": "1.112.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.112.1.zip",
-  "notes": "WhatsApp Sales invoice B2C template: field 'Courier / lorry / transport' (by courier: the courier; by lorry: lorry no. · transporter). Linking a template shows an example value under each chosen field."
+  "version": "1.112.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.112.2.zip",
+  "notes": "Factory Wages: printing to the chosen printer now prints the voucher of every plant (PPI PLANT and KI PLANT), not only the first."
 }
