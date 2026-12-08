@@ -1,5 +1,5 @@
 {
-  "version": "1.113.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.113.2.zip",
-  "notes": "Factory Wages and Factory Expenses vouchers: at the bottom, left — the total of PPI PLANT and KI PLANT and the total of both; right — the signature lines, once for both plants."
+  "version": "1.114.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.114.0.zip",
+  "notes": "Payment Reminder: 🌐 button on every due row — opens WhatsApp Web with the reminder message ready (invoice list, total due, bank details) to the buyer's number; check and press Send in WhatsApp. No Meta template needed."
 }
