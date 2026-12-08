@@ -1,5 +1,5 @@
 {
-  "version": "1.112.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.112.2.zip",
-  "notes": "Factory Wages: printing to the chosen printer now prints the voucher of every plant (PPI PLANT and KI PLANT), not only the first."
+  "version": "1.113.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.113.0.zip",
+  "notes": "Factory Wages voucher: both plants on one A4 landscape page — left half PPI PLANT, right half KI PLANT. Page Setup of the wages voucher turned to A4 landscape once."
 }
