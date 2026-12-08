@@ -1,5 +1,5 @@
 {
-  "version": "1.113.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.113.1.zip",
-  "notes": "👁 Preview added wherever a paper prints straight to the printer: inward / freight voucher (list and voucher window), envelope (invoice page), Factory Wages voucher (page and saved months), Factory Expenses voucher list."
+  "version": "1.113.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.113.2.zip",
+  "notes": "Factory Wages and Factory Expenses vouchers: at the bottom, left — the total of PPI PLANT and KI PLANT and the total of both; right — the signature lines, once for both plants."
 }
