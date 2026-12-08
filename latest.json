@@ -1,5 +1,5 @@
 {
-  "version": "1.115.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.2.zip",
-  "notes": "Accounts menu: 'Receive Payment' removed — use Accounts → Payments Received → + Receive payment (or the dashboard icon)."
+  "version": "1.115.3",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.3.zip",
+  "notes": "Payment Reminder opens on the due invoices of both firms. Buyer chart window (click a buyer in Analysis / Orders Expected): ✉ Order reminder email button."
 }
