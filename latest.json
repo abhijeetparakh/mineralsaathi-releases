@@ -1,5 +1,5 @@
 {
-  "version": "1.116.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.116.0.zip",
-  "notes": "Dashboard: Bags running low box removed; a blinking 🛍️ Bags Running Low icon shows while bags are low. Clicking it opens Bags, where the low bag types blink red (with the buyer bag reminders: Start / Stop / Send now)."
+  "version": "1.117.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.117.0.zip",
+  "notes": "New menu Marketplace → Amazon: fetches the Amazon seller account's sales, returns and Amazon fees (commission, shipping, closing fee, TCS, refunds, ads, adjustments) with the SP-API — last 2 years, month by month, then every 6 hours; older years by importing Seller Central report files. Sales report (month by month, products, states, return reasons, fees, net paid), Orders (fees and net per order), Returns, API settings. Wages per Amazon pack added to Factory Wages under PPI PLANT (returned packs still count)."
 }
