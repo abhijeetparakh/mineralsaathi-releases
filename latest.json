@@ -1,5 +1,5 @@
 {
-  "version": "1.115.7",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.7.zip",
-  "notes": "Stock IN page: New stock in on the left; on the right Total stock in, then Received from (by supplier), then Stock IN entries."
+  "version": "1.115.8",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.8.zip",
+  "notes": "Stock IN page: on the right — Stock IN entries at the top (scrolls inside), then Total stock in, then Received from at the bottom."
 }
