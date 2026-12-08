@@ -1,5 +1,5 @@
 {
-  "version": "1.113.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.113.0.zip",
-  "notes": "Factory Wages voucher: both plants on one A4 landscape page — left half PPI PLANT, right half KI PLANT. Page Setup of the wages voucher turned to A4 landscape once."
+  "version": "1.113.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.113.1.zip",
+  "notes": "👁 Preview added wherever a paper prints straight to the printer: inward / freight voucher (list and voucher window), envelope (invoice page), Factory Wages voucher (page and saved months), Factory Expenses voucher list."
 }
