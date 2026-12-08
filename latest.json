@@ -1,5 +1,5 @@
 {
-  "version": "1.115.3",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.3.zip",
-  "notes": "Payment Reminder opens on the due invoices of both firms. Buyer chart window (click a buyer in Analysis / Orders Expected): ✉ Order reminder email button."
+  "version": "1.115.4",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.4.zip",
+  "notes": "Buyer chart window: the buttons (Full buyer report, Order reminder email, Call, WhatsApp, Email) are now the same size and style."
 }
