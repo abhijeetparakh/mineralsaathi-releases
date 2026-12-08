@@ -1,5 +1,5 @@
 {
-  "version": "1.115.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.0.zip",
-  "notes": "Factory → Daily Labour: daily entry (date; lines of plant, number of labour, work done, rate, total; + Add line). Factory Wages adds the month's labour under each plant by itself — one row per rate (total labours × rate); a rate with one entry keeps its work done. Payment Reminder 🌐 opens the WhatsApp app of the PC (like Marketing), else WhatsApp Web."
+  "version": "1.115.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.115.1.zip",
+  "notes": "Payment Reminder moved from Reports to the Accounts menu (Accounts → Payment Reminder)."
 }
