@@ -1,5 +1,5 @@
 {
-  "version": "1.119.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.119.1.zip",
-  "notes": "Amazon → Year by year: shipping cost charged by Amazon per year (and % of sales), and a Shipping cost ₹ view in the month-by-month comparison."
+  "version": "1.120.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.0.zip",
+  "notes": "Sales invoices: 🌐 WhatsApp Web button on every invoice in All Sales Invoices and on the invoice page — opens the WhatsApp app of the PC (or WhatsApp Web) with the same words as the WhatsApp Meta template (B2B / B2C) to the buyer's number; press Send there. ✓ shows once opened."
 }
