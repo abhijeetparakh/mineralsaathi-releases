@@ -1,5 +1,5 @@
 {
-  "version": "1.120.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.0.zip",
-  "notes": "Sales invoices: 🌐 WhatsApp Web button on every invoice in All Sales Invoices and on the invoice page — opens the WhatsApp app of the PC (or WhatsApp Web) with the same words as the WhatsApp Meta template (B2B / B2C) to the buyer's number; press Send there. ✓ shows once opened."
+  "version": "1.120.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.1.zip",
+  "notes": "Buyers (B2B): when Test report compulsory is YES, choose the test report to send (Master → Analysis Reports) — it goes with this buyer's invoices; Automatic keeps the report of the item sent."
 }
