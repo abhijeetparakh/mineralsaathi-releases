@@ -1,5 +1,5 @@
 {
-  "version": "1.119.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.119.0.zip",
-  "notes": "Marketplace → Amazon: new 📅 Year by year tab — every F.Y. side by side (orders, packs, sales, growth, average per order, returns, refunds, Amazon fees, net paid) and a month-by-month comparison of the years (sales / packs / orders) with a chart."
+  "version": "1.119.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.119.1.zip",
+  "notes": "Amazon → Year by year: shipping cost charged by Amazon per year (and % of sales), and a Shipping cost ₹ view in the month-by-month comparison."
 }
