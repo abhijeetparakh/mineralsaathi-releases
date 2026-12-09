@@ -1,5 +1,5 @@
 {
-  "version": "1.120.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.2.zip",
-  "notes": "Master → Analysis Reports: 👁 Preview button — shows the report as it will print / go as PDF (on the chosen firm's letter head, for the chosen buyer); 🖨 Print now prints straight away. Both save changes first."
+  "version": "1.120.3",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.3.zip",
+  "notes": "Buyer items: an item with another colour (or mesh / form) is no longer refused as a copy; the buyer's item list shows colour · mesh · form under the item name."
 }
