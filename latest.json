@@ -1,5 +1,5 @@
 {
-  "version": "1.120.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.1.zip",
-  "notes": "Buyers (B2B): when Test report compulsory is YES, choose the test report to send (Master → Analysis Reports) — it goes with this buyer's invoices; Automatic keeps the report of the item sent."
+  "version": "1.120.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.2.zip",
+  "notes": "Master → Analysis Reports: 👁 Preview button — shows the report as it will print / go as PDF (on the chosen firm's letter head, for the chosen buyer); 🖨 Print now prints straight away. Both save changes first."
 }
