@@ -1,5 +1,5 @@
 {
-  "version": "1.118.4",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.118.4.zip",
-  "notes": "Settings → Marketplace → Amazon API: 'Wages start from' date — Amazon packing wages count only orders from that date."
+  "version": "1.119.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.119.0.zip",
+  "notes": "Marketplace → Amazon: new 📅 Year by year tab — every F.Y. side by side (orders, packs, sales, growth, average per order, returns, refunds, Amazon fees, net paid) and a month-by-month comparison of the years (sales / packs / orders) with a chart."
 }
