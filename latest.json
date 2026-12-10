@@ -1,5 +1,5 @@
 {
-  "version": "1.122.5",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.5.zip",
-  "notes": "Expected Orders: a buyer (B2B or B2C) invoiced in the last 15 days is no longer shown, and gets no automatic order reminder."
+  "version": "1.122.6",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.6.zip",
+  "notes": "Expected Orders: 'ONLINE SELF / ONLINE WEBSITE ...' buyers are matched on the name after ONLINE (same buyer as the B2C customer with that name) and appear only under B2C. A buyer is not shown while it, or any company of its Group of companies, is in the Orders Book (no automatic reminder either)."
 }
