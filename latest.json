@@ -1,5 +1,5 @@
 {
-  "version": "1.122.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.2.zip",
-  "notes": "L.R. copies from WhatsApp: the sender now gets a WhatsApp reply. Attached: invoice no., buyer, qty, lorry no., invoice date and transporter. Not matched: 'check the dashboard'. Can be switched off in L.R. receiving numbers."
+  "version": "1.122.3",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.3.zip",
+  "notes": "The dashboard now refreshes by itself when a card has something new (L.R. copy to attach, bags or raw material low, calls, orders, bills due) - checked every 15 seconds and when you come back to the window. It does not refresh while a box is open or while you are typing."
 }
