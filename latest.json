@@ -1,5 +1,5 @@
 {
-  "version": "1.120.4",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.4.zip",
-  "notes": "Transporters master: 🔍 Get details from GST (name, address, district, state, PAN, proprietor). Buyer B2B, Suppliers and Transporters: the name from GST now always fills the name box (trade name, else legal name; buttons switch between them)."
+  "version": "1.120.5",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.5.zip",
+  "notes": "Sales invoice edit: when an invoice with an e-way bill is saved with a changed amount or quantity (or a new e-way bill no.), the software looks for the new e-way bill PDF and replaces the old one (or asks for it). An edited invoice's PDF is made again as soon as it is saved."
 }
