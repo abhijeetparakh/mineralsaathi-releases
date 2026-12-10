@@ -1,5 +1,5 @@
 {
-  "version": "1.122.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.1.zip",
-  "notes": "L.R. copies from WhatsApp - new matching rule: first the invoice no. / L.R. no. / bilty no. on the copy is looked for among the invoices and sample dispatches of the last 10 days only; then lorry no., buyer GSTIN and seller GSTIN are compared, and the copy is attached when at least half of them match. Otherwise it waits in the list with the reason."
+  "version": "1.122.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.2.zip",
+  "notes": "L.R. copies from WhatsApp: the sender now gets a WhatsApp reply. Attached: invoice no., buyer, qty, lorry no., invoice date and transporter. Not matched: 'check the dashboard'. Can be switched off in L.R. receiving numbers."
 }
