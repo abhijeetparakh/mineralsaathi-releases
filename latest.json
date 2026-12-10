@@ -1,5 +1,5 @@
 {
-  "version": "1.121.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.121.0.zip",
-  "notes": "L.R. copies sent on WhatsApp by your transporters are now read and attached to their invoice by themselves (Sales Invoice -> L.R. copies from WhatsApp; set the numbers with 'L.R. receiving numbers'). No reply is sent. Copies the software is not sure about wait there to be attached by hand, and a blinking dashboard icon shows them. Fix: the analysis / test report is now sent with an invoice ONLY when the buyer master says Test report = YES."
+  "version": "1.122.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.0.zip",
+  "notes": "L.R. copies from WhatsApp now also go to Marketing sample dispatches (matched on Ref No., tracking no., vehicle, customer mobile, name, pincode, GSTIN) and to B2C invoices (customer mobile, name, docket no.). A sample dispatch's L.R. shows as a 📄 L.R. button on the enquiry page, and an empty tracking no. is filled with the L.R. no."
 }
