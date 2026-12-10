@@ -1,5 +1,5 @@
 {
-  "version": "1.120.9",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.9.zip",
-  "notes": "Daily Labour list: ✏ Edit button on every day — opens it to change or delete (saving asks for the edit password)."
+  "version": "1.121.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.121.0.zip",
+  "notes": "L.R. copies sent on WhatsApp by your transporters are now read and attached to their invoice by themselves (Sales Invoice -> L.R. copies from WhatsApp; set the numbers with 'L.R. receiving numbers'). No reply is sent. Copies the software is not sure about wait there to be attached by hand, and a blinking dashboard icon shows them. Fix: the analysis / test report is now sent with an invoice ONLY when the buyer master says Test report = YES."
 }
