@@ -1,5 +1,5 @@
 {
-  "version": "1.120.5",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.5.zip",
-  "notes": "Sales invoice edit: when an invoice with an e-way bill is saved with a changed amount or quantity (or a new e-way bill no.), the software looks for the new e-way bill PDF and replaces the old one (or asks for it). An edited invoice's PDF is made again as soon as it is saved."
+  "version": "1.120.6",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.6.zip",
+  "notes": "Sales invoice page: 📄 Upload new e-way bill (when one is already attached) — choose the new e-way bill PDF; it is checked against the invoice, replaces the old one and its number, and the invoice PDF is made again."
 }
