@@ -1,5 +1,5 @@
 {
-  "version": "1.120.8",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.8.zip",
-  "notes": "Daily Labour: ◀ ▶ buttons (and Alt + ← / →) beside the date to change the day; the plant boxes at the top show the total labours of the month; the daily total rows in the list are removed."
+  "version": "1.120.9",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.9.zip",
+  "notes": "Daily Labour list: ✏ Edit button on every day — opens it to change or delete (saving asks for the edit password)."
 }
