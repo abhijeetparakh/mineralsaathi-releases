@@ -1,5 +1,5 @@
 {
-  "version": "1.122.3",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.3.zip",
-  "notes": "The dashboard now refreshes by itself when a card has something new (L.R. copy to attach, bags or raw material low, calls, orders, bills due) - checked every 15 seconds and when you come back to the window. It does not refresh while a box is open or while you are typing."
+  "version": "1.122.4",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.4.zip",
+  "notes": "Expected Orders: buyers in the same Group of companies share one order reminder - when one company is reminded, the others move to Reminded for 30 days and get no automatic reminder. The Remind email button is now also on Stopped buying."
 }
