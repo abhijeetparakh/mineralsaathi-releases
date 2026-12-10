@@ -1,5 +1,5 @@
 {
-  "version": "1.122.4",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.4.zip",
-  "notes": "Expected Orders: buyers in the same Group of companies share one order reminder - when one company is reminded, the others move to Reminded for 30 days and get no automatic reminder. The Remind email button is now also on Stopped buying."
+  "version": "1.122.5",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.5.zip",
+  "notes": "Expected Orders: a buyer (B2B or B2C) invoiced in the last 15 days is no longer shown, and gets no automatic order reminder."
 }
