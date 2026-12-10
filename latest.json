@@ -1,5 +1,5 @@
 {
-  "version": "1.120.7",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.7.zip",
-  "notes": "Safety: an invoice / proforma / transporter-invoice PDF of an old name is removed only when it is surely another file than the new one and inside this PC's PDF folder; electricity bill PDFs already in place are never deleted when a bill is saved again."
+  "version": "1.120.8",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.8.zip",
+  "notes": "Daily Labour: ◀ ▶ buttons (and Alt + ← / →) beside the date to change the day; the plant boxes at the top show the total labours of the month; the daily total rows in the list are removed."
 }
