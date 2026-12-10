@@ -1,5 +1,5 @@
 {
-  "version": "1.120.6",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.6.zip",
-  "notes": "Sales invoice page: 📄 Upload new e-way bill (when one is already attached) — choose the new e-way bill PDF; it is checked against the invoice, replaces the old one and its number, and the invoice PDF is made again."
+  "version": "1.120.7",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.120.7.zip",
+  "notes": "Safety: an invoice / proforma / transporter-invoice PDF of an old name is removed only when it is surely another file than the new one and inside this PC's PDF folder; electricity bill PDFs already in place are never deleted when a bill is saved again."
 }
