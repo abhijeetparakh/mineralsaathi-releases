@@ -1,5 +1,5 @@
 {
-  "version": "1.122.7",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.7.zip",
-  "notes": "Expected Orders: each row under Stopped buying has a 'Company closed' button. A closed company moves to the new 'Closed companies' tab and gets no order reminders; Reopen brings it back."
+  "version": "1.122.8",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.8.zip",
+  "notes": "New sales invoice: choose the Seller company (Parakh Marketing / Parakh Fertilizer) next to the buyer box and the buyer list shows only the buyers billed by that company. 'All companies' shows everyone; the choice is remembered for the next invoice."
 }
