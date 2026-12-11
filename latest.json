@@ -1,5 +1,5 @@
 {
-  "version": "1.123.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.123.0.zip",
-  "notes": "Marketing Communication: the WhatsApp message is copied into the Note as you type it, choose a ready message, or press the new 'Refine the message' button. The Note stays open: text you add before or after the copied message is kept."
+  "version": "1.123.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.123.1.zip",
+  "notes": "Marketing Communication: new '<- Back to calls' button at the top returns to the pending calls list you came from (Today's Calls or Reports -> Pending calls)."
 }
