@@ -1,5 +1,5 @@
 {
-  "version": "1.124.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.124.0.zip",
-  "notes": "Send to my phone (same Wi-Fi, no Bluetooth needed): in Marketing Communication press 'Send to my phone' - the customer's number opens in your phone's dialer, tap Call. Set up once: scan the QR shown by the button with the phone, type your name, keep the page open."
+  "version": "1.124.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.124.1.zip",
+  "notes": "Send to my phone: the phone page no longer asks for an ID and password - the QR shown on the PC carries a phone key that only lets the phone receive numbers. New 'Connect a phone' link shows the QR again."
 }
