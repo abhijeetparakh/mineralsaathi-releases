@@ -1,5 +1,5 @@
 {
-  "version": "1.122.9",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.9.zip",
-  "notes": "Marketing call entry: next call quick buttons now also have +40, +45 and +60 days."
+  "version": "1.123.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.123.0.zip",
+  "notes": "Marketing Communication: the WhatsApp message is copied into the Note as you type it, choose a ready message, or press the new 'Refine the message' button. The Note stays open: text you add before or after the copied message is kept."
 }
