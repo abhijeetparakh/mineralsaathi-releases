@@ -1,5 +1,5 @@
 {
-  "version": "1.122.8",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.8.zip",
-  "notes": "New sales invoice: choose the Seller company (Parakh Marketing / Parakh Fertilizer) next to the buyer box and the buyer list shows only the buyers billed by that company. 'All companies' shows everyone; the choice is remembered for the next invoice."
+  "version": "1.122.9",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.122.9.zip",
+  "notes": "Marketing call entry: next call quick buttons now also have +40, +45 and +60 days."
 }
