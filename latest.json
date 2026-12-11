@@ -1,5 +1,5 @@
 {
-  "version": "1.125.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.125.1.zip",
-  "notes": "📲 Send to my phone now tries Bluetooth first: on a PC with a phone paired in Windows Phone Link (Bluetooth), the call starts straight on the phone - nothing to tap. Without it, the number goes to the phone linked over Wi-Fi, as before. Dashboard -> Link Phone shows whether Phone Link is ready on this PC."
+  "version": "1.125.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.125.2.zip",
+  "notes": "Link Phone: shows whether your phone is connected - Bluetooth (Phone Link): '<phone> connected' or 'not connected' (paired but Bluetooth off / out of range, then the number goes over Wi-Fi); Wi-Fi phone: connected or screen off. The Dashboard Link Phone icon shows the same."
 }
