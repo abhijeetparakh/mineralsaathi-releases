@@ -1,5 +1,5 @@
 {
-  "version": "1.126.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.126.0.zip",
-  "notes": "Factory Expenses: new 'Maintenance expenses' button - plant, date, supplier the items were bought from, and each item purchased with qty, rate and narration. It counts in the factory cost (average cost per MT) like the other factory expenses. Items are kept in Master -> Item List -> Maintenance items. Dashboard: no longer slowed by the Bluetooth (Phone Link) check - it runs in the background every 20 minutes (Link Phone -> Check now to check at once)."
+  "version": "1.126.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.126.1.zip",
+  "notes": "Dashboard: new Factory Expenses icon - opens Factory Expenses (Monthly, General, Maintenance) in one click."
 }
