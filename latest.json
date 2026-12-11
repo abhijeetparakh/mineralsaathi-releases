@@ -1,5 +1,5 @@
 {
-  "version": "1.123.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.123.1.zip",
-  "notes": "Marketing Communication: new '<- Back to calls' button at the top returns to the pending calls list you came from (Today's Calls or Reports -> Pending calls)."
+  "version": "1.123.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.123.2.zip",
+  "notes": "Voice typing: a small mic button (and EN / Hindi switch) next to every Refine button - in notes, WhatsApp messages and email boxes. Click, speak, the words are typed where the cursor is; click again to stop. Say 'full stop', 'comma', 'question mark' or 'new line' for those marks. Uses the PC's default microphone and needs internet. The Refine message no longer says 'no AI in this browser'."
 }
