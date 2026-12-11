@@ -1,5 +1,5 @@
 {
-  "version": "1.123.4",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.123.4.zip",
-  "notes": "Voice typing: while listening, a line next to the mic shows the microphone's name and a sound-level bar, what it is hearing, and a clear message when something is wrong (mic blocked, no sound, no internet / Windows online speech recognition off)."
+  "version": "1.123.5",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.123.5.zip",
+  "notes": "Marketing Communication: new 'Call on my phone' button under the call QR - one click dials the number on your mobile through Windows Phone Link (setup steps under 'How to set up?')."
 }
