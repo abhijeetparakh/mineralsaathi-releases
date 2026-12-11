@@ -1,5 +1,5 @@
 {
-  "version": "1.124.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.124.1.zip",
-  "notes": "Send to my phone: the phone page no longer asks for an ID and password - the QR shown on the PC carries a phone key that only lets the phone receive numbers. New 'Connect a phone' link shows the QR again."
+  "version": "1.124.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.124.2.zip",
+  "notes": "Marketing Communication: the 'Call on my phone' (Phone Link) button is removed - use 'Send to my phone' (Wi-Fi) or the call QR."
 }
