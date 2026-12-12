@@ -1,5 +1,5 @@
 {
-  "version": "1.126.3",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.126.3.zip",
-  "notes": "Buyer Report -> All invoices: new Print preview button - the list of invoices (date, invoice, items, qty, taxable, total, transport, lorry no., L.R. no., e-way bill) on the letterhead of the selling firm (separate pages for each firm), with totals and a place to sign."
+  "version": "1.126.4",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.126.4.zip",
+  "notes": "Buyer master: Group of companies now has a clear '— No group —' choice to take a buyer out of its group. Fix: an older buyer without a billing firm could not be saved at all ('Billing firm must be ...') - its other details can now be changed."
 }
