@@ -1,5 +1,5 @@
 {
-  "version": "1.128.3",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.128.3.zip",
-  "notes": "Settings -> Data location: new 'Second backup folder' - every backup (after each invoice and every hour) is also copied to a second place you choose (another drive, USB drive or Google Drive). The last 10 days are kept there too; a problem there never stops the first backup."
+  "version": "1.129.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.129.0.zip",
+  "notes": "Buyers B2B and B2C: buyers without an email show '+ Add email' instead of Order reminder - it opens the buyer's master with the email box ready. New '📊 Report' button on every buyer opens the Buyer report (now also for B2C customers). Buyers B2C now has a full-width list like B2B (click a row to edit); the customer's invoices are in its Buyer report."
 }
