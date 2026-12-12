@@ -1,5 +1,5 @@
 {
-  "version": "1.127.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.127.0.zip",
-  "notes": "L.R. copies from WhatsApp: hand-written copies - the transporter's printed name / GSTIN is read; when only one invoice of that transporter from the last 3 days is waiting for an L.R. (or the lorry no. picks one), the copy is attached. An invoice no. or lorry no. typed with the photo (caption) is used too. Letters and digits that look alike (O/0, B/8, S/5...) no longer spoil a match. New '👁 what was read' link, and 🗑 Delete / Delete all removed in the Removed tab."
+  "version": "1.127.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.127.1.zip",
+  "notes": "L.R. copies from WhatsApp: the 'From' column is now 'Sent by (WhatsApp)' - our own office number shows as 'Office number (...)' instead of one firm's name, and each attached copy shows the firm of its invoice (e.g. Invoice of Parakh Marketing)."
 }
