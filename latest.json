@@ -1,5 +1,5 @@
 {
-  "version": "1.129.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.129.2.zip",
-  "notes": "Buyer lists: the Reminder column now comes right after the name, and the Report column right before Mobile (B2B and B2C)."
+  "version": "1.130.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.130.0.zip",
+  "notes": "New '← Back' button at the top left of every screen: it goes back to the screen you were on before (e.g. Buyer report -> back to Buyers B2B), step by step. Alt + Left arrow works the same way."
 }
