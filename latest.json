@@ -1,5 +1,5 @@
 {
-  "version": "1.126.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.126.1.zip",
-  "notes": "Dashboard: new Factory Expenses icon - opens Factory Expenses (Monthly, General, Maintenance) in one click."
+  "version": "1.126.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.126.2.zip",
+  "notes": "Buyer Report -> All invoices: new columns Transport, Lorry no., L.R. no. and E-way bill (courier: courier name and docket no.). Also in the CSV download."
 }
