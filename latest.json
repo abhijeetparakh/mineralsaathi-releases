@@ -1,5 +1,5 @@
 {
-  "version": "1.126.5",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.126.5.zip",
-  "notes": "Buyer Report: From / To dates at the top next to the buyer - the whole report (totals, charts, items, All invoices, print and export) shows only those dates. The printed list of invoices now fills each page (30 rows) instead of leaving a blank space."
+  "version": "1.126.6",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.126.6.zip",
+  "notes": "Invoice made from the Orders book: the number of bags (and qty) now starts at 0 - type the bags being sent; they are no longer filled in from the order."
 }
