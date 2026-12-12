@@ -1,5 +1,5 @@
 {
-  "version": "1.128.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.128.1.zip",
-  "notes": "Buyers B2B: the list now shows only buyers with a GSTIN. Buyers without GSTIN (old individual buyers from before the B2C list - their old invoices are under them) are on a new 'Without GSTIN' tab. The ONLINE SALE ledger stays in the list."
+  "version": "1.128.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.128.2.zip",
+  "notes": "Order reminder: no longer refused for buyers with too few past orders - they get a general 'Greetings from us, please share your next requirement' email (from their last invoice details), which can be changed before sending."
 }
