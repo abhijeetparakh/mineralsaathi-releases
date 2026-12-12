@@ -1,5 +1,5 @@
 {
-  "version": "1.129.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.129.1.zip",
-  "notes": "Buyers B2B list: the Email column is removed (the email is still in the buyer's form; buyers without one show + Add email)."
+  "version": "1.129.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.129.2.zip",
+  "notes": "Buyer lists: the Reminder column now comes right after the name, and the Report column right before Mobile (B2B and B2C)."
 }
