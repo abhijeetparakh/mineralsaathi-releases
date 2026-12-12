@@ -1,5 +1,5 @@
 {
-  "version": "1.128.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.128.0.zip",
-  "notes": "Buyer master (B2B and B2C): new 'Order reminder' button on every buyer - sends the order expected reminder email (it goes to the Email log). It is switched off for 30 days after a reminder was sent (to the buyer or a company of its group). Settings -> Email templates: new 'CC' table - for each kind of email choose whether our own email (e.g. sales@...) gets a copy, and add other addresses that should always get a copy."
+  "version": "1.128.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.128.1.zip",
+  "notes": "Buyers B2B: the list now shows only buyers with a GSTIN. Buyers without GSTIN (old individual buyers from before the B2C list - their old invoices are under them) are on a new 'Without GSTIN' tab. The ONLINE SALE ledger stays in the list."
 }
