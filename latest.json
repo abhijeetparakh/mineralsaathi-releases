@@ -1,5 +1,5 @@
 {
-  "version": "1.126.4",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.126.4.zip",
-  "notes": "Buyer master: Group of companies now has a clear '— No group —' choice to take a buyer out of its group. Fix: an older buyer without a billing firm could not be saved at all ('Billing firm must be ...') - its other details can now be changed."
+  "version": "1.126.5",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.126.5.zip",
+  "notes": "Buyer Report: From / To dates at the top next to the buyer - the whole report (totals, charts, items, All invoices, print and export) shows only those dates. The printed list of invoices now fills each page (30 rows) instead of leaving a blank space."
 }
