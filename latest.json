@@ -1,5 +1,5 @@
 {
-  "version": "1.128.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.128.2.zip",
-  "notes": "Order reminder: no longer refused for buyers with too few past orders - they get a general 'Greetings from us, please share your next requirement' email (from their last invoice details), which can be changed before sending."
+  "version": "1.128.3",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.128.3.zip",
+  "notes": "Settings -> Data location: new 'Second backup folder' - every backup (after each invoice and every hour) is also copied to a second place you choose (another drive, USB drive or Google Drive). The last 10 days are kept there too; a problem there never stops the first backup."
 }
