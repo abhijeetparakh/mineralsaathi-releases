@@ -1,5 +1,5 @@
 {
-  "version": "1.129.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.129.0.zip",
-  "notes": "Buyers B2B and B2C: buyers without an email show '+ Add email' instead of Order reminder - it opens the buyer's master with the email box ready. New '📊 Report' button on every buyer opens the Buyer report (now also for B2C customers). Buyers B2C now has a full-width list like B2B (click a row to edit); the customer's invoices are in its Buyer report."
+  "version": "1.129.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.129.1.zip",
+  "notes": "Buyers B2B list: the Email column is removed (the email is still in the buyer's form; buyers without one show + Add email)."
 }
