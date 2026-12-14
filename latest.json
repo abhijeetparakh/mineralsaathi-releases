@@ -1,5 +1,5 @@
 {
-  "version": "1.131.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.131.0.zip",
-  "notes": "Buyer master (B2B and B2C): 'Payment by (days)' is merged into Payment terms - choose 100% ADVANCE (default) or 1-45 DAYS CREDIT (or your other terms); reminders count the credit days. Send payment reminder follows the terms (advance = NO, credit = YES) until you change it. Test report stays NO by default. GST lookup now fills the Contact person (the proprietor, or the legal name when the box is empty)."
+  "version": "1.131.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.131.1.zip",
+  "notes": "Invoice and proforma: typing the quantity (MT) now fills the number of bags. If it is not a whole number of bags, the bags are rounded up to a full bag and the quantity is changed to match (e.g. 35 MT of 30 kg bags = 1167 bags = 35.010 MT)."
 }
