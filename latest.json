@@ -1,5 +1,5 @@
 {
-  "version": "1.130.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.130.1.zip",
-  "notes": "Dashboard -> Orders Book: next to the number of orders it now shows the total quantity to dispatch, with the split by material in brackets (Diatomaceous, Zeoclay, Gypsum - only the materials in the orders)."
+  "version": "1.131.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.131.0.zip",
+  "notes": "Buyer master (B2B and B2C): 'Payment by (days)' is merged into Payment terms - choose 100% ADVANCE (default) or 1-45 DAYS CREDIT (or your other terms); reminders count the credit days. Send payment reminder follows the terms (advance = NO, credit = YES) until you change it. Test report stays NO by default. GST lookup now fills the Contact person (the proprietor, or the legal name when the box is empty)."
 }
