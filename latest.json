@@ -1,5 +1,5 @@
 {
-  "version": "1.132.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.132.1.zip",
-  "notes": "GST details now fill the Buyer name in Sample Dispatch / enquiry (proprietor's name; legal name when the box is empty)."
+  "version": "1.133.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.133.0.zip",
+  "notes": "Google Drive backup: daily at a set time and/or when closing, the backup is uploaded into a 'Mineral Saathi Backup' folder inside a shared Google Drive folder, named 'Parakh Mineral Billing YYYY-MM-DD.db' (last 10 days kept). Set up in Settings → Data location."
 }
