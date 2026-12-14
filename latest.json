@@ -1,5 +1,5 @@
 {
-  "version": "1.131.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.131.1.zip",
-  "notes": "Invoice and proforma: typing the quantity (MT) now fills the number of bags. If it is not a whole number of bags, the bags are rounded up to a full bag and the quantity is changed to match (e.g. 35 MT of 30 kg bags = 1167 bags = 35.010 MT)."
+  "version": "1.131.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.131.2.zip",
+  "notes": "Proforma Invoices: each row now has an Edit button (it opens the proforma to change and save; the page is called Edit Proforma Invoice)."
 }
