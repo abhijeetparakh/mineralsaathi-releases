@@ -1,5 +1,5 @@
 {
-  "version": "1.131.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.131.2.zip",
-  "notes": "Proforma Invoices: each row now has an Edit button (it opens the proforma to change and save; the page is called Edit Proforma Invoice)."
+  "version": "1.132.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.132.0.zip",
+  "notes": "Proforma invoice: new Dispatch date - it is printed on the proforma, and when it is chosen the proforma goes into the Orders Book with that dispatch date (changing the date later changes the order's date too). A proforma without a dispatch date is not added to the Orders Book."
 }
