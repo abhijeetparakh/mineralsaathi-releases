@@ -1,5 +1,5 @@
 {
-  "version": "1.133.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.133.1.zip",
-  "notes": "Google Drive backup: any folder link works — share the folder with the connected Google account as Editor and paste its link; the card shows which account to share with, and a clear message if the folder isn't shared."
+  "version": "1.134.0",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.0.zip",
+  "notes": "WhatsApp QR: link your own WhatsApp by scanning a QR code (Settings → WhatsApp). New tabs: Meta templates, and 'Which way sends what' — choose WhatsApp QR or Meta (or Web/app) for each message; the other way is used when the chosen one can't send. The 🌐 WhatsApp buttons send from WhatsApp QR first. Dashboard button shows if WhatsApp QR is connected."
 }
