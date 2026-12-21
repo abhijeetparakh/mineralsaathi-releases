@@ -1,5 +1,5 @@
 {
-  "version": "1.134.4",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.4.zip",
-  "notes": "WhatsApp: new Chats — WhatsApp QR window (WhatsApp menu, and tabs on the chat page) to read client replies and answer them from the software; the WhatsApp Meta chat window now shows only Meta messages. Suppliers: wider packing item box, a picture for each supplier item, packing orders in PCS with only item + quantity. Bags: 💬 Order on every bag/liner row. Marketing → Communication WhatsApp messages go without the 'Message Sent By Mineral Saathi' line."
+  "version": "1.134.5",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.5.zip",
+  "notes": "WhatsApp QR chat window now works like WhatsApp Desktop: chat list with search, Unread / Favourites / Groups, pin, archive; reply, copy, forward, star, delete for me; emoji, photos, documents, invoice PDF, voice recording, quick replies (/), paste and drag-and-drop; contact info with invoices and orders; notifications with sound. Chats of buyers, Marketing enquiries, transporters and suppliers linked in the software come in by themselves, shown with the company name and contact person; other WhatsApp chats are never read. Chats stay in Mineral Saathi even if WhatsApp QR is unlinked."
 }
