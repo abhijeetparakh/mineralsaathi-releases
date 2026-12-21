@@ -1,5 +1,5 @@
 {
-  "version": "1.134.0",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.0.zip",
-  "notes": "WhatsApp QR: link your own WhatsApp by scanning a QR code (Settings → WhatsApp). New tabs: Meta templates, and 'Which way sends what' — choose WhatsApp QR or Meta (or Web/app) for each message; the other way is used when the chosen one can't send. The 🌐 WhatsApp buttons send from WhatsApp QR first. Dashboard button shows if WhatsApp QR is connected."
+  "version": "1.134.1",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.1.zip",
+  "notes": "Fix: All Sales Invoices opens again (gstOk error). WhatsApp: QR first for every message (thumb rule); every WhatsApp button drafts a message to check, then sends; buyer and transporter WhatsApp groups; product photos with order messages; order confirmation + ask dispatch date with approx. freight (last freight to the pincode + Rs. 200); buyer's dispatch reply offered into the Orders Book; invoice PDF (with e-way bill and delivery location) to the transporter; L.R. copies from transporters' numbers and groups on WhatsApp QR; L.R. reminder after 24 h. Freight check against agreed rates. WhatsApp QR logged-out email alert. Monthly backup check. Dashboard WhatsApp QR tile (green/red)."
 }
