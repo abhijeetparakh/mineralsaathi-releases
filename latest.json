@@ -1,5 +1,5 @@
 {
-  "version": "1.134.1",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.1.zip",
-  "notes": "Fix: All Sales Invoices opens again (gstOk error). WhatsApp: QR first for every message (thumb rule); every WhatsApp button drafts a message to check, then sends; buyer and transporter WhatsApp groups; product photos with order messages; order confirmation + ask dispatch date with approx. freight (last freight to the pincode + Rs. 200); buyer's dispatch reply offered into the Orders Book; invoice PDF (with e-way bill and delivery location) to the transporter; L.R. copies from transporters' numbers and groups on WhatsApp QR; L.R. reminder after 24 h. Freight check against agreed rates. WhatsApp QR logged-out email alert. Monthly backup check. Dashboard WhatsApp QR tile (green/red)."
+  "version": "1.134.2",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.2.zip",
+  "notes": "WhatsApp groups are picked from the groups on WhatsApp QR (no spelling mistakes) in Buyers B2B / B2C, Transporters and Suppliers. Every message sent from WhatsApp QR ends with '-Message Sent By Mineral Saathi'. New: Supplier → Order on WhatsApp (items + quantity, plant, date; to the supplier's group or mobile, with product photos)."
 }
