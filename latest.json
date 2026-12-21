@@ -1,5 +1,5 @@
 {
-  "version": "1.134.3",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.3.zip",
-  "notes": "Suppliers: + Add item works again (also for packing-material suppliers, with bag types). Dashboard Orders Book: 💬 WhatsApp button on each order (order confirmation or ask dispatch date). WhatsApp messages now go in the background: the send box closes at once, the WhatsApp log shows SENDING → SENT, a failure shows its reason with an Open WhatsApp button."
+  "version": "1.134.4",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.4.zip",
+  "notes": "WhatsApp: new Chats — WhatsApp QR window (WhatsApp menu, and tabs on the chat page) to read client replies and answer them from the software; the WhatsApp Meta chat window now shows only Meta messages. Suppliers: wider packing item box, a picture for each supplier item, packing orders in PCS with only item + quantity. Bags: 💬 Order on every bag/liner row. Marketing → Communication WhatsApp messages go without the 'Message Sent By Mineral Saathi' line."
 }
