@@ -1,5 +1,5 @@
 {
-  "version": "1.134.2",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.2.zip",
-  "notes": "WhatsApp groups are picked from the groups on WhatsApp QR (no spelling mistakes) in Buyers B2B / B2C, Transporters and Suppliers. Every message sent from WhatsApp QR ends with '-Message Sent By Mineral Saathi'. New: Supplier → Order on WhatsApp (items + quantity, plant, date; to the supplier's group or mobile, with product photos)."
+  "version": "1.134.3",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.3.zip",
+  "notes": "Suppliers: + Add item works again (also for packing-material suppliers, with bag types). Dashboard Orders Book: 💬 WhatsApp button on each order (order confirmation or ask dispatch date). WhatsApp messages now go in the background: the send box closes at once, the WhatsApp log shows SENDING → SENT, a failure shows its reason with an Open WhatsApp button."
 }
