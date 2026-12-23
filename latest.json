@@ -1,5 +1,5 @@
 {
-  "version": "1.134.6",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.6.zip",
-  "notes": "Pictures everywhere: upload, Ctrl+V paste, drag & drop, and a straighten / turn / crop window (auto straighten for papers and L.R. copies). Bag type pictures (Item List → Bag type) are sent with packing orders to suppliers; supplier items have no picture column now. Supplier orders: needed-by date today + 3 days. WhatsApp QR: photos go surely (paste, then menu, then as a document), the group list shows only real groups with a 🔍 Test button, and old chats of buyers, Marketing, transporters and suppliers are brought in by themselves."
+  "version": "1.134.7",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.7.zip",
+  "notes": "WhatsApp QR: photos and PDFs now go like a person does it — 📎 → Photos & videos / Document → the file window gets the file (surer on every PC). The WhatsApp draft window shows the full product / bag picture on the right side."
 }
