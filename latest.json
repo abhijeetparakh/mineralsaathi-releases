@@ -1,5 +1,5 @@
 {
-  "version": "1.134.7",
-  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.7.zip",
-  "notes": "WhatsApp QR: photos and PDFs now go like a person does it — 📎 → Photos & videos / Document → the file window gets the file (surer on every PC). The WhatsApp draft window shows the full product / bag picture on the right side."
+  "version": "1.134.8",
+  "url": "https://raw.githubusercontent.com/abhijeetparakh/mineralsaathi-releases/main/updates/MineralSaathi-update-1.134.8.zip",
+  "notes": "WhatsApp QR files (invoice PDFs to transporters, bag pictures): a 4th way (drop on the chat), a better check that WhatsApp took the file, Enter to send when no Send button is seen, real file names, and on a failure whatsapp-qr-last-error.png + .txt in %LOCALAPPDATA%\\MineralSaathi to find the cause."
 }
